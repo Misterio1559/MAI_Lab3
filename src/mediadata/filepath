@@ -1,0 +1,14 @@
+{
+    "version": "0.0.0.1",
+    "objects": [
+        {
+            "ID": "m1",
+            "name": "Song One",
+            "category": "rock",
+            "year": 2020,
+            "durability": 300,
+            "author": "Artist",
+            "album": "Album"
+        }
+    ]
+}

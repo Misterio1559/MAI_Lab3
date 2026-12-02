@@ -67,7 +67,7 @@ class Catalog:
         return list(filter(lambda x: name.lower() in x.name.lower(), self.music.values()))
 
     def __contains__(self, item):
-        return item in self.music
+        return item in self.music.values()
 
     def __len__(self):
         return len(self.music)

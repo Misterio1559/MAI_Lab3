@@ -3,7 +3,6 @@ import sys
 import pytest
 from pathlib import Path
 
-# Кодовая база лежит в src/ (или в корне).
 SRC = Path(__file__).resolve().parent.parent / "src" / "mediadata"
 sys.path.insert(0, str(SRC))
 

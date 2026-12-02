@@ -6,8 +6,6 @@ from errors import CatalogError
 from catalog_json import dump_catalog_to_json, get_catalog_from_json, add_json_data_to_catalog
 from .conftest import make_music
 
-# ----- +3: undo последней операции -----
-
 def test_undo_add(catalog):
     catalog.add(make_music(ID="m1"))
     catalog.undo()

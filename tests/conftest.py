@@ -33,11 +33,6 @@ def make_music(
 
 @pytest.fixture
 def catalog():
-    """Чистый экземпляр каталога.
-
-    Reset class-level state — обход текущего бага, где music/undo_info объявлены
-    на уровне класса. Если реализация исправлена — эти ветки просто не выполнятся.
-    """
     if hasattr(Catalog, "music"):
         Catalog.music = []
     if hasattr(Catalog, "undo_info"):
